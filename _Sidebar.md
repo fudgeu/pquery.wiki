@@ -1,7 +1,7 @@
-## Getting Started
+# Getting Started
 
 [Test link 1](google.com)
 
-## Reference
+# Reference
 
 [Creating a Plugin]()
